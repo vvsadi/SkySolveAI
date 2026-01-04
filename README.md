@@ -1,0 +1,1 @@
+AI assistant prototype for the airline industry usecase that automates booking, rebooking, customer review, and policy retrieval, using speech-text, knowledge base for recommendations, and email automation using AssemblyAI, OpenAI, and Gmail APIs, reducing the manual effort for customers and customer agents.
