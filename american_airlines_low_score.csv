@@ -1,0 +1,91 @@
+review,category,score,overallscore,sentiment
+"Intent: complaint
+Policy: N/A
+
+Summary:
+- The customer experienced a delayed flight and encountered rude staff during their recent trip with American Airlines.
+
+Recommendations:
+- Apologize for the inconvenience caused by the delay and staff behavior.
+- Offer compensation or goodwill gesture to address the customer's dissatisfaction.
+
+Extracted fields:
+- Name: John Doe
+- Email: N/A
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April, 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are truly sorry for the inconvenience you faced during your recent trip with us.",,2,2.0,Negative
+"Intent: complaint
+Policy: change_policy
+
+Summary:
+- The customer experienced a delayed flight, broken baggage, lack of clear updates, and rude staff during their travel with American Airlines.
+- The customer is seeking compensation for their negative experience.
+
+Recommendations:
+- Contact American Airlines customer service to file a formal complaint and request compensation.
+- Provide detailed documentation of the issues faced during the trip for a more effective resolution.
+
+Extracted fields:
+- Name: John Doe
+- Email: adityavemparalausa@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April, 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 1
+- Empathy Response: We are truly sorry for the challenges you faced during your journey.
+- Complaint Category: delayed flight",delayed flight,1,1.0,Negative
+"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- Customer experienced baggage issues during their recent flight from New York to Chicago on 30th April, 2025.
+- Customer is seeking advice on compensation for the lost baggage.
+
+Recommendations:
+- Contact our Baggage Services team immediately to report the lost baggage and start the compensation process.
+- Provide all necessary details and documentation to support your claim.
+
+Extracted fields:
+- Name: John Doe
+- Email: adityavemparalausa@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April, 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are truly sorry for the inconvenience you've faced with your lost baggage.
+- Complaint Category: baggage issues",baggage issues,2,2.0,Negative
+"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- The customer experienced issues with baggage handling, including lost baggage and damaged luggage.
+- The customer is seeking compensation for the bad experience.
+
+Recommendations:
+- Contact customer service to file a formal complaint and request compensation.
+- Provide details of the lost and damaged baggage for documentation purposes.
+
+Extracted fields:
+- Name: John Doe
+- Email: N/A
+- From City: Dallas
+- To City: Denver
+- Travel Date: 30th April, 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are truly sorry to hear about your experience and the inconvenience caused.
+- Complaint Category: baggage issues",baggage issues,2,2.0,Negative

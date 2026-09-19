@@ -1,0 +1,271 @@
+unique_id,AirlineName,OverallScore,Review,sentiment,category
+618ca881-09c7-4e76-8c79-3a15fe7a355b,Americal Airlines,1.0,"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- The customer experienced significant issues with their luggage during a recent flight.
+- The customer is seeking compensation for the damaged luggage.
+
+Recommendations:
+- Contact customer service to file a formal complaint and request compensation for the damaged luggage.
+- Provide detailed documentation of the luggage damage and any related expenses for a smoother resolution process.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 1
+- Empathy Response: We are truly sorry for the inconvenience you faced during your recent trip. 
+- Complaint Category: baggage issues",Negative,baggage issues
+e1d58177-bf7b-4343-94cc-829f4e601188,Americal Airlines,5.0,"Intent: complaint
+Policy: N/A
+
+Summary:
+- The customer expresses satisfaction with the service received during their recent flight.
+
+Recommendations:
+- Acknowledge the positive feedback and thank the customer for their kind words.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: N/A
+- From City: Dallas
+- To City: Detroit
+- Travel Date: N/A
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Positive
+- Sentiment Score: 5
+- Empathy Response: Thank you for sharing your positive experience with us.
+- Complaint Category: Other",Positive,Other
+565b3b99-35bb-4de9-813f-5271470dbcaa,Americal Airlines,2.0,"Intent: complaint
+Policy: N/A
+
+Summary:
+- The customer had a negative experience with rude staff and discomfort during the flight.
+- The customer is seeking compensation for the inconvenience caused by the airline staff.
+
+Recommendations:
+- Investigate the incident to address the customer's concerns promptly.
+- Offer appropriate compensation or resolution for the inconvenience experienced by the customer.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are truly sorry to hear about your experience, Tom. We will look into this matter and reach out to you shortly.
+- Complaint Category: Rude Staff",Negative,Rude Staff
+6eded8f7-5d7e-4e34-bab1-d1b217a8cf3d,American Airlines,2.0,"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- The customer experienced baggage issues with delayed delivery and damage to their luggage.
+- The customer is seeking compensation for the inconvenience caused.
+
+Recommendations:
+- Review the Baggage Policy for compensation guidelines and procedures.
+- Apologize for the inconvenience caused and offer a resolution for the damaged baggage.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We apologize for the inconvenience you experienced with your baggage. We will assist you in resolving this matter promptly.
+- Complaint Category: Baggage issues",Negative,Baggage issues
+c440b1fd-4eb5-452c-95bb-ec0a32409b76,American Airlines,2.0,"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- The customer experienced baggage issues with their broken and damaged baggage.
+- The customer is seeking compensation for the inconvenience.
+
+Recommendations:
+- Review the Baggage Policy for compensation guidelines.
+- Apologize for the inconvenience caused and offer a resolution.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We apologize for the inconvenience you faced with your baggage. We will address your concerns promptly.
+- Complaint Category: Baggage issues",Negative,Baggage issues
+ed9002d5-ab1a-44f1-967e-2457df93e6fd,American Airlines,2.0,"Intent: complaint
+Policy: N/A
+
+Summary:
+- The customer had a negative experience with rude staff during a flight from New York to Chicago.
+- The staff disregarded the customer's request for an upgrade due to an injury and placed them in an uncomfortable middle seat.
+
+Recommendations:
+- Investigate the incident and address staff behavior.
+- Offer compensation or resolution to the customer for the poor experience.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are sorry to hear about your experience. We will look into this matter promptly.
+- Complaint Category: Rude Staff",Negative,Rude Staff
+f33d7c6e-f19d-4ed8-a8b5-b87db19384aa,American Airlines,1.0,"Intent: complaint
+Policy: N/A
+
+Summary:
+- The customer had a negative experience with the airline staff in New York, feeling they were insensitive and did not fulfill a promised upgrade to business class.
+Recommendations:
+- Investigate the incident thoroughly to understand what happened.
+- Offer a sincere apology and appropriate compensation to address the customer's dissatisfaction.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 1
+- Empathy Response: We are truly sorry to hear about your experience. We will investigate this matter promptly to address your concerns.
+- Complaint Category: rude staff",Negative,rude staff
+d3aea18c-facb-4bf5-8ff7-a231e089cd7d,American Airlines,2.0,"Intent: complaint
+Policy: N/A
+
+Summary:
+- The customer had a negative experience with rude staff and a last-minute seat change without notification.
+
+Recommendations:
+- Address the staff behavior and lack of communication.
+- Consider compensating the customer for the inconvenience.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We apologize for the disappointing experience you had with our staff. 
+- Complaint Category: Rude staff",Negative,Rude staff
+413b7d54-60c6-40ad-8db2-d9dd95cf7e06,American Airlines,2.0,"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- The customer experienced significant issues with their baggage, including damage and delay in receiving it.
+- The customer is seeking compensation for the poor baggage handling experience.
+
+Recommendations:
+- Offer compensation for the damaged baggage and inconvenience caused.
+- Review and potentially improve baggage handling procedures to prevent similar incidents in the future.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are truly sorry for the inconvenience you faced with your baggage. We will address this matter promptly.
+- Complaint Category: Baggage issues",Negative,Baggage issues
+f2ee55c1-c270-4449-a227-ec5049a63576,American Airlines,1.0,"Intent: complaint
+Policy: Staff Complaints
+
+Summary:
+- The customer had a negative experience with rude staff during their recent flight.
+
+Recommendations:
+- Investigate the incident and address the behavior of the staff involved.
+- Offer appropriate compensation or resolution to the customer for the poor service.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We apologize for the unpleasant experience you had with our staff. Your feedback is valuable to us, and we will address this matter promptly.
+- Complaint Category: rude staff",Negative,rude staff
+d4452946-d5c0-4e8f-b4ae-36c47e9fe486,American Airlines,5.0,"Intent: complaint
+Policy: rewards
+
+Summary:
+- The customer expressed dissatisfaction with the service received during a flight from New York to Chicago.
+- Specifically mentioned being denied a business class upgrade despite eligibility.
+
+Recommendations:
+- Investigate the incident further to understand the circumstances surrounding the denied upgrade.
+- Offer appropriate compensation or resolution to address the customer's negative experience.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We apologize for the poor experience you encountered. We will look into this matter promptly to address your concerns.
+- Complaint Category: Other",Negative,Other
+f792d9d6-41f2-4b15-aaed-094dd67f6d16,American Airlines,2.0,"Intent: complaint
+Policy: Baggage Policy
+
+Summary:
+- Customer experienced baggage issues with damaged luggage.
+- Customer seeks compensation for the damaged baggage.
+
+Recommendations:
+- Investigate the specific damage to the baggage.
+- Offer appropriate compensation based on the extent of damage.
+
+Extracted fields:
+- Name: Tom Smith
+- Email: tom.smith@gmail.com
+- From City: New York
+- To City: Chicago
+- Travel Date: 30th April 2025
+- Current Date: N/A
+- New Date: N/A
+- Sentiment: Negative
+- Sentiment Score: 2
+- Empathy Response: We are sorry to hear about your experience with the damaged baggage. We will look into this matter promptly.
+- Complaint Category: Baggage issues",Negative,Baggage issues

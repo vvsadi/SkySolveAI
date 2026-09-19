@@ -1,0 +1,9 @@
+faster-whisper
+pyaudio
+numpy
+websockets
+pymysql
+python-docx
+openai
+sentence-transformers
+scikit-learn

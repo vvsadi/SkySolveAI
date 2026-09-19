@@ -1,0 +1,62 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Package manager and build artifacts (optional Node support)
+/.pnp
+.pnp.js
+dist/
+dist-ssr/
+/ffmpeg-7.11-essentials_build
+/ffmpeg-7.1.1-essentials_build
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor/IDE settings
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Credentials
+**/credentials.json
+**/buan-6v99-project-109d7ae63e7a.json
+**/token.json
+airline_support_key.txt
+
+# Data files (may contain sensitive information)
+*.csv
+*.xlsx
+*.docx
+*.xls
+
+# Generated documents
+Conversation_Full_*.docx
+itinerary_booking_*.docx
+conversation_*_summary.docx
